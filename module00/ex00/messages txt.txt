@@ -1,0 +1,145 @@
+ 
+
+message 1:
+email for my boss:
+original prompt:
+write me an email for my boss
+
+result:
+Dear Manager,
+
+I hope you are doing well.
+
+I would like to schedule a meeting with you to discuss a few important matters.
+
+Please let me know when you are available.
+
+Best regards,
+[Your Name]
+
+improved prompt:
+You are helping me write a professional email. I am a project manager at Lumio, a company that manufactures lamps. My manager's name is Marek. Our company is moving its headquarters to Magrathea in five weeks, and I need more information about the relocation.
+
+Write a polite and professional email to Marek asking about:
+1. The exact moving date.
+2. What employees need to prepare before moving.
+3. Whether the company will cover moving expenses.
+4. Any important instructions employees should follow.
+
+Keep the email clear, professional, and concise.
+
+
+resuit:
+Dear Marek,
+
+I hope you are doing well.
+
+As Lumio will be relocating its headquarters to Magrathea in five weeks, I would like to ask for some details about the moving process.
+
+Could you please clarify the exact moving date, what employees need to prepare, and whether the company will cover relocation expenses?
+
+I would also appreciate any additional instructions or information regarding the move.
+
+Thank you for your help.
+
+Best regards,
+[Your Name]
+
+
+What made the difference:
+The improved prompt provided specific context, a clear goal, and detailed questions, which helped the AI generate a more relevant and useful email.
+
+
+
+
+
+
+message 2:
+
+exercise 00:
+original prompt:
+dinner idea
+
+result:
+You could make spaghetti with tomato sauce. It is a simple, delicious, and easy dinner to prepare.
+
+
+improved prompt:
+You are helping me plan dinner for my family. I live with my partner and our two children, aged 9 and 6. We are a family of four. We enjoy simple, healthy meals with chicken, vegetables, rice, and pasta. My children prefer mild flavors and do not like spicy food.
+
+We are preparing to move to another planet in five weeks, so we are very busy packing boxes.
+
+Suggest one easy, healthy, and affordable dinner for four people that takes no more than 30 minutes to prepare.
+
+Include the ingredients, quantities, preparation steps, and cooking time. Use simple English.
+
+
+improved result:
+Dinner Idea: Chicken and Vegetable Rice
+
+Servings: 4 people
+Preparation and cooking time: 25 minutes
+
+Ingredients:
+- 2 cups of cooked rice
+- 400 g of chicken breast
+- 1 carrot
+- 1 bell pepper
+- 1 onion
+- 2 tablespoons of olive oil
+- Salt and mild spices
+
+Preparation:
+1. Cut the chicken and vegetables into small pieces.
+2. Heat olive oil in a pan.
+3. Cook the chicken until fully cooked.
+4. Add the vegetables and cook for 5–7 minutes.
+5. Add the cooked rice and mix everything together.
+6. Serve warm.
+
+This meal is healthy, affordable, family-friendly, and quick to prepare.
+
+what made the difference:
+The improved prompt provided information about my family, our food preferences, and time limitations, allowing the AI to suggest a more suitable and practical dinner.
+
+
+
+
+messege3:
+
+Explain pensions:
+
+
+original prompt 
+explain pensions
+
+
+result:
+A pension is money that a person receives after they stop working, usually when they get older. It helps them pay for their living expenses when they retire.
+
+
+improved prompt:
+I am a parent with two children, aged 9 and 6. My 9-year-old child is curious and has asked me why their grandmother does not work anymore.
+
+Explain what a pension is and why people receive it after retirement.
+
+Use very simple English that a 9-year-old child can understand. Include an everyday example and keep the explanation friendly, short, and easy to understand.
+
+
+improved result:
+A pension is money that people receive when they stop working after many years.
+
+Imagine that Grandma worked for many years and saved money for her future. Now that she is older, she can stop working and receive money regularly to help pay for food, clothes, and other things she needs.
+
+This means Grandma can enjoy her retirement without having to go to work every day.
+
+A pension helps people have money to live on when they are older and retired.
+
+
+what made the difference:
+The improved prompt explained the target audience and provided a specific situation, helping the AI give a simple, friendly, and age-appropriate explanation.
+
+
+
+
+
