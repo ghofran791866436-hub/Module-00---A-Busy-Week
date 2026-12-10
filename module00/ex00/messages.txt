@@ -2,6 +2,9 @@
 
 message 1:
 email for my boss:
+
+tools used:chat GPT
+
 original prompt:
 write me an email for my boss
 
@@ -55,8 +58,10 @@ The improved prompt provided specific context, a clear goal, and detailed questi
 
 
 message 2:
-
 exercise 00:
+
+tools used:chat GPT
+
 original prompt:
 dinner idea
 
@@ -109,6 +114,7 @@ messege3:
 
 Explain pensions:
 
+tools used:chat GPT
 
 original prompt 
 explain pensions
